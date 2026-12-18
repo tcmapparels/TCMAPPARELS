@@ -1,0 +1,885 @@
+[
+  {
+    "id": "prod-101",
+    "name": "Supima Heavyweight Crewneck Tee",
+    "category": "T-Shirts",
+    "gender": "Men",
+    "description": "Crafted from 240 GSM combed Supima cotton with a clean ribbed collar and relaxed everyday drape. Pre-shrunk and enzyme-washed for lasting softness.",
+    "price": 1199,
+    "originalPrice": 1599,
+    "discount": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1562157873-818bc0726f68?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["S", "M", "L", "XL", "XXL"],
+    "availableColors": [
+      { "name": "Charcoal Black", "hex": "#1C1C1C" },
+      { "name": "Warm Ivory", "hex": "#F3EFE6" },
+      { "name": "Olive Sage", "hex": "#4B5945" }
+    ],
+    "stock": 42,
+    "rating": 4.8,
+    "reviews": 184,
+    "featured": true,
+    "isNew": false,
+    "bestSeller": true,
+    "trending": true,
+    "fabric": "100% Supima Cotton (240 GSM)",
+    "fit": "Relaxed Fit"
+  },
+  {
+    "id": "prod-102",
+    "name": "Tailored Oxford Button-Down Shirt",
+    "category": "Shirts",
+    "gender": "Men",
+    "description": "Classic breathable Oxford weave tailored for crisp office mornings and effortless weekend layering. Features mother-of-pearl buttons and a curved hem.",
+    "price": 1899,
+    "originalPrice": 2499,
+    "discount": 24,
+    "images": [
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1581655353564-df123a1eb820?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["S", "M", "L", "XL"],
+    "availableColors": [
+      { "name": "Sky Chambray", "hex": "#A9C1D9" },
+      { "name": "Crisp White", "hex": "#FFFFFF" },
+      { "name": "Slate Navy", "hex": "#223347" }
+    ],
+    "stock": 28,
+    "rating": 4.7,
+    "reviews": 129,
+    "featured": true,
+    "isNew": true,
+    "bestSeller": true,
+    "trending": false,
+    "fabric": "100% Organic Cotton Oxford",
+    "fit": "Tailored Regular"
+  },
+  {
+    "id": "prod-103",
+    "name": "Heritage Indigo Denim Jacket",
+    "category": "Jackets",
+    "gender": "Men",
+    "description": "Structured 12.5 oz selvedge-inspired denim trucker jacket with antique brass hardware, reinforced twin-needle stitching, and deep welt pockets.",
+    "price": 3099,
+    "originalPrice": 4199,
+    "discount": 26,
+    "images": [
+      "https://images.unsplash.com/photo-1495105787522-5334e3ffa0ef?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["M", "L", "XL", "XXL"],
+    "availableColors": [
+      { "name": "Indigo Wash", "hex": "#2D4363" },
+      { "name": "Washed Charcoal", "hex": "#33363B" }
+    ],
+    "stock": 18,
+    "rating": 4.9,
+    "reviews": 94,
+    "featured": true,
+    "isNew": false,
+    "bestSeller": true,
+    "trending": true,
+    "fabric": "100% Rigid Cotton Denim",
+    "fit": "Regular Boxy"
+  },
+  {
+    "id": "prod-104",
+    "name": "Selvedge Straight-Fit Jeans",
+    "category": "Jeans",
+    "gender": "Men",
+    "description": "All-season 5-pocket straight denim crafted with 2% comfort elastane for unrestricted movement without losing authentic structure.",
+    "price": 2499,
+    "originalPrice": 3299,
+    "discount": 24,
+    "images": [
+      "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["30", "32", "34", "36"],
+    "availableColors": [
+      { "name": "Mid Vintage Blue", "hex": "#446284" },
+      { "name": "Dark Indigo", "hex": "#1B2838" }
+    ],
+    "stock": 35,
+    "rating": 4.6,
+    "reviews": 112,
+    "featured": false,
+    "isNew": false,
+    "bestSeller": true,
+    "trending": false,
+    "fabric": "98% Cotton, 2% Elastane",
+    "fit": "Straight Fit"
+  },
+  {
+    "id": "prod-105",
+    "name": "Essential Brushed Fleece Hoodie",
+    "category": "Hoodies",
+    "gender": "Men",
+    "description": "380 GSM loop-back French terry hoodie with double-lined hood, dropped shoulders, and tonal kangaroo pocket built for cool evenings.",
+    "price": 2199,
+    "originalPrice": 2899,
+    "discount": 24,
+    "images": [
+      "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["S", "M", "L", "XL", "XXL"],
+    "availableColors": [
+      { "name": "Heather Oatmeal", "hex": "#D8D1C5" },
+      { "name": "Forest Pine", "hex": "#283D32" },
+      { "name": "Jet Black", "hex": "#141414" }
+    ],
+    "stock": 31,
+    "rating": 4.8,
+    "reviews": 163,
+    "featured": true,
+    "isNew": true,
+    "bestSeller": false,
+    "trending": true,
+    "fabric": "85% Cotton, 15% Recycled Poly (380 GSM)",
+    "fit": "Relaxed Drop-Shoulder"
+  },
+  {
+    "id": "prod-106",
+    "name": "Slim Stretch Twill Chinos",
+    "category": "Trousers",
+    "gender": "Men",
+    "description": "Peach-finished stretch twill chinos that bridge formal trousers and weekend denim with a clean tapered leg and hidden coin pocket.",
+    "price": 1999,
+    "originalPrice": 2599,
+    "discount": 23,
+    "images": [
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["30", "32", "34", "36"],
+    "availableColors": [
+      { "name": "Sandstone Khaki", "hex": "#C2B29B" },
+      { "name": "Deep Navy", "hex": "#1E2A3A" },
+      { "name": "Stone Grey", "hex": "#7D7F82" }
+    ],
+    "stock": 26,
+    "rating": 4.7,
+    "reviews": 87,
+    "featured": false,
+    "isNew": true,
+    "bestSeller": false,
+    "trending": false,
+    "fabric": "97% Cotton Twill, 3% Spandex",
+    "fit": "Slim Tapered"
+  },
+  {
+    "id": "prod-107",
+    "name": "Piqué Knit Everyday Polo",
+    "category": "T-Shirts",
+    "gender": "Men",
+    "description": "Breathable honeycomb piqué polo with structured flat-knit collar, two-button placket, and side-split hem for smart-casual versatility.",
+    "price": 1399,
+    "originalPrice": 1799,
+    "discount": 22,
+    "images": [
+      "https://images.unsplash.com/photo-1581655353564-df123a1eb820?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["S", "M", "L", "XL"],
+    "availableColors": [
+      { "name": "Ivory Cream", "hex": "#F5F2EB" },
+      { "name": "Terracotta Rust", "hex": "#9A3B26" },
+      { "name": "Midnight Navy", "hex": "#1A2538" }
+    ],
+    "stock": 50,
+    "rating": 4.5,
+    "reviews": 74,
+    "featured": false,
+    "isNew": false,
+    "bestSeller": false,
+    "trending": true,
+    "fabric": "100% Combed Piqué Cotton",
+    "fit": "Classic Regular"
+  },
+  {
+    "id": "prod-108",
+    "name": "Café Racer Faux-Leather Jacket",
+    "category": "Jackets",
+    "gender": "Men",
+    "description": "Minimalist moto-inspired jacket crafted from supple vegan leather with matte gunmetal zippers, quilted lining, and interior chest pocket.",
+    "price": 3999,
+    "originalPrice": 5299,
+    "discount": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1495105787522-5334e3ffa0ef?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["M", "L", "XL"],
+    "availableColors": [
+      { "name": "Espresso Brown", "hex": "#4B3124" },
+      { "name": "Matte Black", "hex": "#1A1A1A" }
+    ],
+    "stock": 14,
+    "rating": 4.9,
+    "reviews": 68,
+    "featured": true,
+    "isNew": true,
+    "bestSeller": false,
+    "trending": true,
+    "fabric": "Premium Polyurethane Shell, Viscose Lining",
+    "fit": "Tailored Fit"
+  },
+  {
+    "id": "prod-109",
+    "name": "Merino Blend Waffle Knit Sweater",
+    "category": "Casual Wear",
+    "gender": "Men",
+    "description": "Lightweight thermal waffle-knit pullover spun from breathable cotton-merino yarn for refined transitional layering.",
+    "price": 2399,
+    "originalPrice": 2999,
+    "discount": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["S", "M", "L", "XL"],
+    "availableColors": [
+      { "name": "Oatmeal Melange", "hex": "#DDD6C8" },
+      { "name": "Charcoal", "hex": "#363636" }
+    ],
+    "stock": 22,
+    "rating": 4.7,
+    "reviews": 53,
+    "featured": false,
+    "isNew": true,
+    "bestSeller": false,
+    "trending": false,
+    "fabric": "70% Cotton, 30% Fine Merino Wool",
+    "fit": "Regular Fit"
+  },
+  {
+    "id": "prod-110",
+    "name": "Pleated Relaxed Wool-Touch Trousers",
+    "category": "Trousers",
+    "gender": "Men",
+    "description": "Single-pleated tailored trousers featuring an elasticated back waist and crisp front crease for contemporary architectural styling.",
+    "price": 2299,
+    "originalPrice": 2899,
+    "discount": 21,
+    "images": [
+      "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["30", "32", "34", "36"],
+    "availableColors": [
+      { "name": "Charcoal Slate", "hex": "#3B3E42" },
+      { "name": "Warm Taupe", "hex": "#9B8F80" }
+    ],
+    "stock": 19,
+    "rating": 4.6,
+    "reviews": 41,
+    "featured": false,
+    "isNew": false,
+    "bestSeller": false,
+    "trending": false,
+    "fabric": "Viscose-Polyester Twill",
+    "fit": "Relaxed Tapered"
+  },
+  {
+    "id": "prod-201",
+    "name": "Belted Linen Wrap Midi Dress",
+    "category": "Dresses",
+    "gender": "Women",
+    "description": "Airy European flax-linen midi dress with an adjustable waist tie, concealed side-seam pockets, and softly gathered cap sleeves.",
+    "price": 2699,
+    "originalPrice": 3499,
+    "discount": 23,
+    "images": [
+      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["XS", "S", "M", "L", "XL"],
+    "availableColors": [
+      { "name": "Warm Alabaster", "hex": "#F4EFE6" },
+      { "name": "Terracotta Clay", "hex": "#9A3B26" },
+      { "name": "Sage Mist", "hex": "#8B9B87" }
+    ],
+    "stock": 25,
+    "rating": 4.9,
+    "reviews": 211,
+    "featured": true,
+    "isNew": true,
+    "bestSeller": true,
+    "trending": true,
+    "fabric": "100% Pure Linen",
+    "fit": "Relaxed A-Line"
+  },
+  {
+    "id": "prod-202",
+    "name": "Botanical Wrap Summer Dress",
+    "category": "Dresses",
+    "gender": "Women",
+    "description": "Fluid viscose-crepe midi dress printed with subtle botanical motifs. Designed with a flattering V-neckline and flutter sleeves.",
+    "price": 2199,
+    "originalPrice": 2899,
+    "discount": 24,
+    "images": [
+      "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["XS", "S", "M", "L", "XL"],
+    "availableColors": [
+      { "name": "Terracotta Bloom", "hex": "#B45643" },
+      { "name": "Midnight Botanical", "hex": "#1F2937" }
+    ],
+    "stock": 30,
+    "rating": 4.8,
+    "reviews": 146,
+    "featured": true,
+    "isNew": false,
+    "bestSeller": true,
+    "trending": true,
+    "fabric": "100% EcoVero Viscose",
+    "fit": "Wrap Silhouette"
+  },
+  {
+    "id": "prod-203",
+    "name": "Handloom Cotton A-Line Kurti",
+    "category": "Kurtis",
+    "gender": "Women",
+    "description": "Artisanal handspun cotton kurti featuring delicate tonal thread embroidery along the yoke, 3/4th sleeves, and breathable side slits.",
+    "price": 1599,
+    "originalPrice": 2099,
+    "discount": 24,
+    "images": [
+      "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "availableColors": [
+      { "name": "Saffron Rust", "hex": "#B55239" },
+      { "name": "Indigo Block", "hex": "#283E59" },
+      { "name": "Ivory Gold", "hex": "#EAE0CE" }
+    ],
+    "stock": 38,
+    "rating": 4.9,
+    "reviews": 235,
+    "featured": true,
+    "isNew": true,
+    "bestSeller": true,
+    "trending": true,
+    "fabric": "100% Handloom Slub Cotton",
+    "fit": "Straight A-Line"
+  },
+  {
+    "id": "prod-204",
+    "name": "Embroidered Festive Kurta Set",
+    "category": "Ethnic Wear",
+    "gender": "Women",
+    "description": "Two-piece Chanderi-blend festive kurta paired with cropped cigarette pants. Finished with fine zari piping and breathable mulmul lining.",
+    "price": 3299,
+    "originalPrice": 4299,
+    "discount": 23,
+    "images": [
+      "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["S", "M", "L", "XL", "XXL"],
+    "availableColors": [
+      { "name": "Crimson Rose", "hex": "#8F2D36" },
+      { "name": "Emerald Silk", "hex": "#1E5643" }
+    ],
+    "stock": 16,
+    "rating": 4.8,
+    "reviews": 98,
+    "featured": true,
+    "isNew": true,
+    "bestSeller": false,
+    "trending": true,
+    "fabric": "Chanderi Silk-Cotton with Mulmul Lining",
+    "fit": "Regular Ethnic Fit"
+  },
+  {
+    "id": "prod-205",
+    "name": "Structured Tailored Single-Breasted Blazer",
+    "category": "Western Wear",
+    "gender": "Women",
+    "description": "Modern single-breasted blazer with clean notch lapels, structured shoulder pads, and a smooth satin-twill lining for boardroom or evening polish.",
+    "price": 3499,
+    "originalPrice": 4599,
+    "discount": 24,
+    "images": [
+      "https://images.unsplash.com/photo-1613498401195-33546cd26db3?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["XS", "S", "M", "L", "XL"],
+    "availableColors": [
+      { "name": "Espresso Camel", "hex": "#9B7A5E" },
+      { "name": "Onyx Black", "hex": "#141414" }
+    ],
+    "stock": 20,
+    "rating": 4.7,
+    "reviews": 79,
+    "featured": true,
+    "isNew": false,
+    "bestSeller": false,
+    "trending": true,
+    "fabric": "Recycled Poly-Viscose Suiting",
+    "fit": "Tailored Relaxed"
+  },
+  {
+    "id": "prod-206",
+    "name": "Oversized Street Fleece Hoodie",
+    "category": "Casual Wear",
+    "gender": "Women",
+    "description": "Cozy boxy-fit fleece pullover crafted with ultra-soft brushed interior, deep rib cuffs, and effortless street-ready proportions.",
+    "price": 1999,
+    "originalPrice": 2599,
+    "discount": 23,
+    "images": [
+      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["XS", "S", "M", "L"],
+    "availableColors": [
+      { "name": "Sunlit Ochre", "hex": "#D9A441" },
+      { "name": "Stone Ivory", "hex": "#ECE8DF" }
+    ],
+    "stock": 29,
+    "rating": 4.8,
+    "reviews": 115,
+    "featured": false,
+    "isNew": true,
+    "bestSeller": true,
+    "trending": true,
+    "fabric": "80% Organic Cotton, 20% Polyester",
+    "fit": "Oversized"
+  },
+  {
+    "id": "prod-207",
+    "name": "High-Waist Pleated Midi Skirt",
+    "category": "Western Wear",
+    "gender": "Women",
+    "description": "Sunburst-pleated high-rise skirt with a comfortable concealed elasticated waistband and fluid movement from desk to dinner.",
+    "price": 1799,
+    "originalPrice": 2399,
+    "discount": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["XS", "S", "M", "L", "XL"],
+    "availableColors": [
+      { "name": "Champagne Taupe", "hex": "#C7B9A5" },
+      { "name": "Obsidian", "hex": "#1B1B1B" }
+    ],
+    "stock": 24,
+    "rating": 4.6,
+    "reviews": 67,
+    "featured": false,
+    "isNew": false,
+    "bestSeller": false,
+    "trending": false,
+    "fabric": "100% Satin-Finish Georgette",
+    "fit": "High-Waist Flowy"
+  },
+  {
+    "id": "prod-208",
+    "name": "Ribbed Cotton Everyday Top",
+    "category": "Tops",
+    "gender": "Women",
+    "description": "Soft modal-cotton ribbed top with a flattering scoop neckline and clean cap sleeves. An effortless wardrobe anchor year-round.",
+    "price": 999,
+    "originalPrice": 1299,
+    "discount": 23,
+    "images": [
+      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1562157873-818bc0726f68?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["XS", "S", "M", "L", "XL"],
+    "availableColors": [
+      { "name": "Natural Oat", "hex": "#E7E0D3" },
+      { "name": "Espresso", "hex": "#3E2F28" },
+      { "name": "Rust Terracotta", "hex": "#9A3B26" }
+    ],
+    "stock": 55,
+    "rating": 4.7,
+    "reviews": 192,
+    "featured": false,
+    "isNew": false,
+    "bestSeller": true,
+    "trending": false,
+    "fabric": "95% Cotton Modal, 5% Elastane",
+    "fit": "Body-Skimming"
+  },
+  {
+    "id": "prod-209",
+    "name": "Double-Breasted Wool Blend Trench",
+    "category": "Western Wear",
+    "gender": "Women",
+    "description": "Longline tailored wool-blend coat with storm welt pockets, horn-style buttons, and a sleek silhouette for winter layering.",
+    "price": 4499,
+    "originalPrice": 5999,
+    "discount": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1613498401195-33546cd26db3?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["S", "M", "L", "XL"],
+    "availableColors": [
+      { "name": "Camel Hair", "hex": "#B58D63" },
+      { "name": "Charcoal", "hex": "#2B2B2B" }
+    ],
+    "stock": 12,
+    "rating": 4.9,
+    "reviews": 58,
+    "featured": true,
+    "isNew": true,
+    "bestSeller": false,
+    "trending": true,
+    "fabric": "60% Wool, 40% Recycled Polyester",
+    "fit": "Tailored Longline"
+  },
+  {
+    "id": "prod-210",
+    "name": "High-Rise Wide-Leg Denim Jeans",
+    "category": "Jeans",
+    "gender": "Women",
+    "description": "Vintage-inspired high-waisted wide-leg jeans crafted from breathable organic cotton denim with a clean ankle-skimming hem.",
+    "price": 2399,
+    "originalPrice": 2999,
+    "discount": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["26", "28", "30", "32", "34"],
+    "availableColors": [
+      { "name": "Light Vintage Indigo", "hex": "#6C88A8" },
+      { "name": "Deep Rinse", "hex": "#213247" }
+    ],
+    "stock": 33,
+    "rating": 4.7,
+    "reviews": 104,
+    "featured": false,
+    "isNew": true,
+    "bestSeller": false,
+    "trending": false,
+    "fabric": "99% Organic Cotton, 1% Elastane",
+    "fit": "High-Rise Wide Leg"
+  },
+  {
+    "id": "prod-211",
+    "name": "Pointelle Knit Button Cardigan",
+    "category": "Tops",
+    "gender": "Women",
+    "description": "Delicate pointelle-knit cardigan with tortoiseshell buttons and ribbed cuffs. Wear buttoned as a top or draped over dresses.",
+    "price": 1899,
+    "originalPrice": 2499,
+    "discount": 24,
+    "images": [
+      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["XS", "S", "M", "L"],
+    "availableColors": [
+      { "name": "Soft Cream", "hex": "#F3EFE4" },
+      { "name": "Dusty Rose", "hex": "#C99A96" }
+    ],
+    "stock": 21,
+    "rating": 4.8,
+    "reviews": 62,
+    "featured": false,
+    "isNew": false,
+    "bestSeller": false,
+    "trending": false,
+    "fabric": "100% Fine Combed Cotton",
+    "fit": "Cropped Regular"
+  },
+  {
+    "id": "prod-212",
+    "name": "Block-Print Tiered Cotton Kurti",
+    "category": "Kurtis",
+    "gender": "Women",
+    "description": "Artisanal Bagru-inspired block-print tiered kurti in featherlight cambric cotton. Breathable for humid days and effortless with palazzos.",
+    "price": 1449,
+    "originalPrice": 1899,
+    "discount": 24,
+    "images": [
+      "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["S", "M", "L", "XL", "XXL"],
+    "availableColors": [
+      { "name": "Indigo & Cream", "hex": "#2D4263" },
+      { "name": "Terracotta Ochre", "hex": "#A84A32" }
+    ],
+    "stock": 36,
+    "rating": 4.7,
+    "reviews": 118,
+    "featured": false,
+    "isNew": true,
+    "bestSeller": false,
+    "trending": false,
+    "fabric": "100% Cambric Cotton",
+    "fit": "Flared Tiered"
+  },
+  {
+    "id": "prod-301",
+    "name": "Kids Organic Cotton Play Tee",
+    "category": "T-Shirts",
+    "gender": "Kids",
+    "ageGroup": "4–8 Years",
+    "description": "Ultra-soft GOTS-certified organic cotton jersey t-shirt with tagless neck label and reinforced seams built for active play.",
+    "price": 699,
+    "originalPrice": 899,
+    "discount": 22,
+    "images": [
+      "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1562157873-818bc0726f68?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["2-3Y", "4-5Y", "6-7Y", "8-9Y", "10-12Y"],
+    "availableColors": [
+      { "name": "Rust Coral", "hex": "#C85A44" },
+      { "name": "Sky Blue", "hex": "#6A9EC5" },
+      { "name": "Sunshine", "hex": "#E2B544" }
+    ],
+    "stock": 48,
+    "rating": 4.9,
+    "reviews": 103,
+    "featured": true,
+    "isNew": true,
+    "bestSeller": true,
+    "trending": false,
+    "fabric": "100% Organic Combed Cotton",
+    "fit": "Comfort Play Fit"
+  },
+  {
+    "id": "prod-302",
+    "name": "Kids Stretch Denim Dungarees",
+    "category": "Jeans",
+    "gender": "Kids",
+    "ageGroup": "2–6 Years",
+    "description": "Playful soft-washed stretch denim overalls with adjustable brass straps, snap buttons for easy changing, and rolled cuffs.",
+    "price": 1399,
+    "originalPrice": 1799,
+    "discount": 22,
+    "images": [
+      "https://images.unsplash.com/photo-1503944583266-fcec43e7e590?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["2-3Y", "4-5Y", "6-7Y", "8-9Y"],
+    "availableColors": [
+      { "name": "Soft Wash Blue", "hex": "#5C7EA3" },
+      { "name": "Vintage Indigo", "hex": "#2C425B" }
+    ],
+    "stock": 24,
+    "rating": 4.8,
+    "reviews": 76,
+    "featured": false,
+    "isNew": true,
+    "bestSeller": false,
+    "trending": true,
+    "fabric": "98% Cotton, 2% Elastane",
+    "fit": "Relaxed Adjustable"
+  },
+  {
+    "id": "prod-303",
+    "name": "Kids Cozy Fleece Zip Hoodie",
+    "category": "Hoodies",
+    "gender": "Kids",
+    "ageGroup": "6–12 Years",
+    "description": "Warm brushed cotton fleece zip-up hoodie with safe chin-guard zipper and roomy pockets for school mornings and outdoor trips.",
+    "price": 1199,
+    "originalPrice": 1599,
+    "discount": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["4-5Y", "6-7Y", "8-9Y", "10-12Y"],
+    "availableColors": [
+      { "name": "Heather Grey", "hex": "#B4B5B8" },
+      { "name": "Berry Rust", "hex": "#9A3B26" }
+    ],
+    "stock": 30,
+    "rating": 4.7,
+    "reviews": 61,
+    "featured": false,
+    "isNew": false,
+    "bestSeller": false,
+    "trending": false,
+    "fabric": "85% Cotton, 15% Polyester",
+    "fit": "Regular Fit"
+  },
+  {
+    "id": "prod-304",
+    "name": "Kids Chambray Button Shirt",
+    "category": "Shirts",
+    "gender": "Kids",
+    "ageGroup": "4–12 Years",
+    "description": "Pre-washed lightweight cotton chambray shirt with roll-tab sleeves—smart enough for family celebrations, soft enough for daily wear.",
+    "price": 999,
+    "originalPrice": 1299,
+    "discount": 23,
+    "images": [
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1503944583266-fcec43e7e590?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["2-3Y", "4-5Y", "6-7Y", "8-9Y", "10-12Y"],
+    "availableColors": [
+      { "name": "Sky Chambray", "hex": "#8AA8C7" },
+      { "name": "Ivory", "hex": "#F5F2EB" }
+    ],
+    "stock": 22,
+    "rating": 4.8,
+    "reviews": 45,
+    "featured": false,
+    "isNew": false,
+    "bestSeller": false,
+    "trending": false,
+    "fabric": "100% Brushed Cotton Chambray",
+    "fit": "Comfort Regular"
+  },
+  {
+    "id": "prod-111",
+    "name": "Relaxed Garment-Dyed Overshirt",
+    "category": "Shirts",
+    "gender": "Men",
+    "description": "Heavyweight cotton twill shacket dyed in small batches for rich lived-in depth. Features twin chest utility pockets and corozo buttons.",
+    "price": 2599,
+    "originalPrice": 3299,
+    "discount": 21,
+    "images": [
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1495105787522-5334e3ffa0ef?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["S", "M", "L", "XL"],
+    "availableColors": [
+      { "name": "Forest Olive", "hex": "#4A5844" },
+      { "name": "Charcoal", "hex": "#2A2A2A" }
+    ],
+    "stock": 17,
+    "rating": 4.8,
+    "reviews": 82,
+    "featured": false,
+    "isNew": true,
+    "bestSeller": false,
+    "trending": true,
+    "fabric": "100% Brushed Cotton Twill",
+    "fit": "Boxy Overshirt"
+  },
+  {
+    "id": "prod-112",
+    "name": "Everyday Essential 3-Pack Crew Tees",
+    "category": "Casual Wear",
+    "gender": "Men",
+    "description": "Value pack of three 190 GSM breathable combed cotton crewnecks in versatile neutral tones for effortless daily rotation.",
+    "price": 1799,
+    "originalPrice": 2399,
+    "discount": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1562157873-818bc0726f68?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["S", "M", "L", "XL", "XXL"],
+    "availableColors": [
+      { "name": "Monochrome Trio", "hex": "#262626" },
+      { "name": "Earth Trio", "hex": "#8B7D6B" }
+    ],
+    "stock": 60,
+    "rating": 4.9,
+    "reviews": 274,
+    "featured": true,
+    "isNew": false,
+    "bestSeller": true,
+    "trending": false,
+    "fabric": "100% Combed Cotton (190 GSM)",
+    "fit": "Regular Fit"
+  },
+  {
+    "id": "prod-213",
+    "name": "Relaxed Linen Camp-Collar Shirt",
+    "category": "Casual Wear",
+    "gender": "Women",
+    "description": "Breezy short-sleeve camp-collar linen shirt designed for warm weather commutes and resort weekends alike.",
+    "price": 1699,
+    "originalPrice": 2199,
+    "discount": 23,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["XS", "S", "M", "L", "XL"],
+    "availableColors": [
+      { "name": "Sandstone", "hex": "#E2D7C5" },
+      { "name": "Terracotta", "hex": "#9A3B26" }
+    ],
+    "stock": 27,
+    "rating": 4.7,
+    "reviews": 89,
+    "featured": false,
+    "isNew": true,
+    "bestSeller": false,
+    "trending": false,
+    "fabric": "55% Linen, 45% Cotton",
+    "fit": "Relaxed Boxy"
+  },
+  {
+    "id": "prod-214",
+    "name": "Tailored Satin Slip Evening Dress",
+    "category": "Dresses",
+    "gender": "Women",
+    "description": "Bias-cut matte satin midi dress with adjustable slender straps and an effortless liquid drape suited for evening occasions.",
+    "price": 2899,
+    "originalPrice": 3799,
+    "discount": 24,
+    "images": [
+      "https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["XS", "S", "M", "L"],
+    "availableColors": [
+      { "name": "Champagne Bronze", "hex": "#B99976" },
+      { "name": "Deep Espresso", "hex": "#33241E" }
+    ],
+    "stock": 15,
+    "rating": 4.8,
+    "reviews": 64,
+    "featured": true,
+    "isNew": true,
+    "bestSeller": false,
+    "trending": true,
+    "fabric": "Matte Recycled Satin Viscose",
+    "fit": "Bias Skim Fit"
+  },
+  {
+    "id": "prod-305",
+    "name": "Kids Twill Cargo Joggers",
+    "category": "Casual Wear",
+    "gender": "Kids",
+    "ageGroup": "4–12 Years",
+    "description": "Durable cotton-twill joggers with an easy drawstring elastic waist and roomy flap pockets for everyday adventures.",
+    "price": 1099,
+    "originalPrice": 1399,
+    "discount": 21,
+    "images": [
+      "https://images.unsplash.com/photo-1503944583266-fcec43e7e590?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=900&q=80"
+    ],
+    "availableSizes": ["4-5Y", "6-7Y", "8-9Y", "10-12Y"],
+    "availableColors": [
+      { "name": "Olive Khaki", "hex": "#626B54" },
+      { "name": "Navy", "hex": "#243447" }
+    ],
+    "stock": 34,
+    "rating": 4.7,
+    "reviews": 52,
+    "featured": false,
+    "isNew": false,
+    "bestSeller": false,
+    "trending": false,
+    "fabric": "98% Cotton Twill, 2% Elastane",
+    "fit": "Tapered Comfort"
+  }
+]

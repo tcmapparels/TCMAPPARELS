@@ -1,0 +1,43 @@
+{
+  "announcements": [
+    "TCMAPPARELS — Style That Defines You. • Free Express Shipping above ₹1,499",
+    "Autumn/Winter '26 Edit is Live — Use code WELCOME10 for 10% off your first order",
+    "New Arrivals: Breathable Linen & Handloom Kurtis now in stock"
+  ],
+  "hero": {
+    "badge": "NEW SEASON • AUTUMN / WINTER '26",
+    "headline": "Tailored Essentials for Everyday Living.",
+    "subheadline": "Discover thoughtfully crafted apparel built from breathable natural fibers, refined silhouettes, and enduring comfort.",
+    "primaryCta": {
+      "label": "Shop Now",
+      "link": "/shop"
+    },
+    "secondaryCta": {
+      "label": "Explore Collection",
+      "link": "/women"
+    },
+    "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1920&q=80",
+    "stats": [
+      { "value": "300+", "label": "Curated Styles" },
+      { "value": "100%", "label": "Combed Cotton & Linen" },
+      { "value": "15 Days", "label": "Hassle-Free Returns" }
+    ]
+  },
+  "seasonalBanner": {
+    "eyebrow": "SEASONAL CAPSULE",
+    "title": "The Linen & Layering Edit",
+    "description": "Lightweight overshirts, structured blazers, and fluid dresses designed to transition seamlessly from workday to weekend.",
+    "ctaLabel": "Shop Seasonal Edit",
+    "ctaLink": "/shop?sort=newest",
+    "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1600&q=80"
+  },
+  "promoBanner": {
+    "eyebrow": "LIMITED TIME OFFER",
+    "title": "Flat ₹250 Off on Orders Above ₹1,999",
+    "description": "Apply coupon code TCM250 at checkout. Valid across Men's, Women's, and Kids' new arrivals.",
+    "couponCode": "TCM250",
+    "ctaLabel": "Explore Best Sellers",
+    "ctaLink": "/shop?sort=popular",
+    "image": "https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=1600&q=80"
+  }
+}

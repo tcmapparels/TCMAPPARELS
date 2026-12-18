@@ -1,0 +1,34 @@
+[
+  {
+    "id": "rev-1",
+    "name": "Ananya Menon",
+    "city": "Bengaluru",
+    "rating": 5,
+    "verifiedProduct": "Handloom Cotton A-Line Kurti",
+    "quote": "The fabric breathability and stitching finish easily rival boutique designer labels at twice the price. Fits true to size even after multiple washes."
+  },
+  {
+    "id": "rev-2",
+    "name": "Rohan Kulkarni",
+    "city": "Mumbai",
+    "rating": 5,
+    "verifiedProduct": "Supima Heavyweight Crewneck Tee",
+    "quote": "Finally found a heavyweight t-shirt that keeps its collar crisp all day. Delivery to Mumbai took just two days and packaging was completely plastic-free."
+  },
+  {
+    "id": "rev-3",
+    "name": "Meera Nair",
+    "city": "Kochi",
+    "rating": 5,
+    "verifiedProduct": "Belted Linen Midi Dress",
+    "quote": "Clean tailoring and thoughtful pockets! Exchanging one size was effortless and the pickup arrived the very next morning."
+  },
+  {
+    "id": "rev-4",
+    "name": "Vikramaditya Rao",
+    "city": "Hyderabad",
+    "rating": 4,
+    "verifiedProduct": "Tailored Oxford Button-Down",
+    "quote": "Crisp collar roll and super comfortable for long office hours. Already ordered two more shades for work travel."
+  }
+]

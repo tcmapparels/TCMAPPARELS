@@ -1,0 +1,89 @@
+[
+  {
+    "id": "TCM-849201",
+    "date": "2026-12-10T10:15:00Z",
+    "status": "Out for delivery",
+    "paymentStatus": "Paid (Online)",
+    "paymentMethod": "online",
+    "couponCode": "WELCOME10",
+    "subtotal": 4298,
+    "discount": 430,
+    "shippingFee": 0,
+    "totalAmount": 3868,
+    "shippingAddress": {
+      "fullName": "Aarav Sharma",
+      "phone": "9876543210",
+      "line1": "42, 12th Main Road, Indiranagar",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "pincode": "560038"
+    },
+    "items": [
+      {
+        "productId": "prod-101",
+        "name": "Supima Heavyweight Crewneck Tee",
+        "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=600&q=80",
+        "size": "L",
+        "color": "Charcoal Black",
+        "price": 1199,
+        "quantity": 1
+      },
+      {
+        "productId": "prod-103",
+        "name": "Heritage Indigo Denim Jacket",
+        "image": "https://images.unsplash.com/photo-1495105787522-5334e3ffa0ef?auto=format&fit=crop&w=600&q=80",
+        "size": "L",
+        "color": "Indigo Wash",
+        "price": 3099,
+        "quantity": 1
+      }
+    ],
+    "trackingSteps": [
+      { "label": "Order placed", "completed": true, "timestamp": "2026-12-10T10:15:00Z" },
+      { "label": "Payment confirmed", "completed": true, "timestamp": "2026-12-10T10:16:00Z" },
+      { "label": "Packed", "completed": true, "timestamp": "2026-12-11T09:30:00Z" },
+      { "label": "Shipped", "completed": true, "timestamp": "2026-12-12T14:20:00Z" },
+      { "label": "Out for delivery", "completed": true, "timestamp": "2026-12-16T08:10:00Z" },
+      { "label": "Delivered", "completed": false, "timestamp": null }
+    ]
+  },
+  {
+    "id": "TCM-842119",
+    "date": "2026-11-24T16:40:00Z",
+    "status": "Delivered",
+    "paymentStatus": "Paid (Online)",
+    "paymentMethod": "online",
+    "couponCode": null,
+    "subtotal": 2199,
+    "discount": 0,
+    "shippingFee": 0,
+    "totalAmount": 2199,
+    "shippingAddress": {
+      "fullName": "Aarav Sharma",
+      "phone": "9876543210",
+      "line1": "42, 12th Main Road, Indiranagar",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "pincode": "560038"
+    },
+    "items": [
+      {
+        "productId": "prod-202",
+        "name": "Botanical Wrap Midi Dress",
+        "image": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=600&q=80",
+        "size": "M",
+        "color": "Terracotta Bloom",
+        "price": 2199,
+        "quantity": 1
+      }
+    ],
+    "trackingSteps": [
+      { "label": "Order placed", "completed": true, "timestamp": "2026-11-24T16:40:00Z" },
+      { "label": "Payment confirmed", "completed": true, "timestamp": "2026-11-24T16:41:00Z" },
+      { "label": "Packed", "completed": true, "timestamp": "2026-11-25T11:00:00Z" },
+      { "label": "Shipped", "completed": true, "timestamp": "2026-11-26T07:45:00Z" },
+      { "label": "Out for delivery", "completed": true, "timestamp": "2026-11-28T09:15:00Z" },
+      { "label": "Delivered", "completed": true, "timestamp": "2026-11-28T15:50:00Z" }
+    ]
+  }
+]
