@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ChevronDown, ChevronUp, Package, Truck } from 'lucide-react'
-import { orderService } from '../services/api'
+import { useAuth } from '../context/AuthContext'
 import { formatDate, formatPrice } from '../utils/formatters'
 import Breadcrumb from '../components/Breadcrumb'
 import LoadingSpinner from '../components/LoadingSpinner'
@@ -9,19 +9,31 @@ import EmptyState from '../components/EmptyState'
 import SmartImage from '../components/SmartImage'
 
 export default function OrdersPage() {
+  const { getOrders, authReady, isAuthenticated } = useAuth()
   const [orders, setOrders] = useState([])
   const [loading, setLoading] = useState(true)
   const [expandedId, setExpandedId] = useState(null)
 
   useEffect(() => {
-    orderService
-      .getOrders()
-      .then((data) => {
-        setOrders(data)
-        if (data[0]) setExpandedId(data[0].id)
-      })
-      .finally(() => setLoading(false))
-  }, [])
+  if (!authReady) return
+
+  if (!isAuthenticated) {
+    setOrders([])
+    setLoading(false)
+    return
+  }
+
+  getOrders()
+    .then((data) => {
+      setOrders(data)
+      if (data[0]) setExpandedId(data[0].id)
+    })
+    .catch((error) => {
+      console.error('Failed to load orders:', error)
+      setOrders([])
+    })
+    .finally(() => setLoading(false))
+}, [authReady, isAuthenticated, getOrders])
 
   if (loading) return <LoadingSpinner fullScreen label="Loading your orders..." />
 
@@ -35,7 +47,7 @@ export default function OrdersPage() {
             My Orders
           </h1>
           <p className="text-sm text-brand-subtle mt-1">
-            Sample &amp; newly placed orders (live order history will sync from Member 2&apos;s backend).
+            View your order history and track your purchases.
           </p>
         </div>
         <Link

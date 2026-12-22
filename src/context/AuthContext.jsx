@@ -12,6 +12,7 @@ import { auth } from '../config/firebase'
 
 import { firebaseAuthService } from '../services/firebaseAuth'
 import { firebaseUserService } from '../services/firebaseUser'
+import { firebaseOrderService } from '../services/firebaseOrder'
 import { authService, orderService } from '../services/api'
 
 const AuthContext = createContext(null)
@@ -213,20 +214,73 @@ export function AuthProvider({ children }) {
     )
   }, [user])
 
-  const placeOrder = useCallback(async (orderPayload) => {
-    const created = await orderService.createOrder(orderPayload)
+  
+const placeOrder = useCallback(async (orderPayload) => {
+  let created
 
-    const existing = JSON.parse(
-      localStorage.getItem(ORDERS_KEY) || '[]'
-    )
+  if (USE_FIREBASE_AUTH) {
+    const firebaseUser = auth.currentUser
 
-    localStorage.setItem(
-      ORDERS_KEY,
-      JSON.stringify([created, ...existing])
+    if (!firebaseUser) {
+      throw new Error('Please log in before placing an order.')
+    }
+
+    created = await firebaseOrderService.createOrder(
+      firebaseUser,
+      orderPayload
     )
 
     return created
-  }, [])
+  }
+
+  created = await orderService.createOrder(orderPayload)
+
+  const existing = JSON.parse(
+    localStorage.getItem(ORDERS_KEY) || '[]'
+  )
+
+  localStorage.setItem(
+    ORDERS_KEY,
+    JSON.stringify([created, ...existing])
+  )
+
+  return created
+}, [])
+  
+const getOrders = useCallback(async () => {
+  console.log('USE_FIREBASE_AUTH:', USE_FIREBASE_AUTH)
+  console.log('Firebase current user:', auth.currentUser?.uid)
+
+  if (USE_FIREBASE_AUTH) {
+    const firebaseUser = auth.currentUser
+
+    if (!firebaseUser) return []
+
+    const result = await firebaseOrderService.getOrders(firebaseUser.uid)
+
+    console.log('Orders received from Firestore:', result)
+
+    return result
+  }
+
+  console.log('Using MOCK order service')
+  return orderService.getOrders()
+}, [])
+
+const getOrderById = useCallback(async (orderId) => {
+  if (USE_FIREBASE_AUTH) {
+    const firebaseUser = auth.currentUser
+
+    if (!firebaseUser) return null
+
+    return firebaseOrderService.getOrderById(
+      firebaseUser.uid,
+      orderId
+    )
+  }
+
+  return orderService.getOrderById(orderId)
+}, [])
 
   return (
     <AuthContext.Provider
@@ -241,6 +295,8 @@ export function AuthProvider({ children }) {
         addAddress,
         removeAddress,
         placeOrder,
+        getOrders,
+        getOrderById,
       }}
     >
       {children}

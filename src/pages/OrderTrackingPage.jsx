@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom'
 import { Check, CheckCircle2, PackageCheck, Search, Truck } from 'lucide-react'
-import { orderService } from '../services/api'
+import { useAuth } from '../context/AuthContext'
 import { formatDate, formatPrice } from '../utils/formatters'
 import Breadcrumb from '../components/Breadcrumb'
 import LoadingSpinner from '../components/LoadingSpinner'
@@ -17,6 +17,7 @@ const DEFAULT_STEPS = [
 ]
 
 export default function OrderTrackingPage() {
+  const { getOrderById } = useAuth()
   const { orderId } = useParams()
   const navigate = useNavigate()
   const location = useLocation()
@@ -33,8 +34,7 @@ export default function OrderTrackingPage() {
     setLoading(true)
     setNotFound(false)
 
-    orderService
-      .getOrderById(targetId)
+    getOrderById(targetId)
       .then((found) => {
         if (!found) {
           setOrder(null)
@@ -44,7 +44,7 @@ export default function OrderTrackingPage() {
         }
       })
       .finally(() => setLoading(false))
-  }, [orderId])
+  }, [orderId, getOrderById])
 
   const handleLookup = (e) => {
     e.preventDefault()
