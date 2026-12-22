@@ -50,42 +50,89 @@ export default function AccountPage() {
     setSearchParams({ tab })
   }
 
-  const handleSaveProfile = (e) => {
+  
+  const handleSaveProfile = async (e) => {
     e.preventDefault()
+
     if (!profileForm.fullName.trim()) {
       showToast('Full name cannot be empty.', 'error')
       return
     }
-    updateProfile(profileForm)
-    setEditing(false)
-    showToast('Profile details updated.', 'success')
+
+    try {
+      await updateProfile(profileForm)
+      setEditing(false)
+      showToast('Profile details updated.', 'success')
+    } catch (error) {
+      console.error('Profile update failed:', error)
+      showToast('Unable to update profile. Please try again.', 'error')
+    }
   }
 
-  const handleAddAddress = (e) => {
+
+  
+  const handleAddAddress = async (e) => {
     e.preventDefault()
-    if (!newAddr.line1.trim() || !newAddr.city.trim() || !isValidPinCode(newAddr.pincode) || !isValidPhone(newAddr.phone)) {
-      showToast('Please enter a valid address, phone, and 6-digit PIN code.', 'error')
+
+    if (
+      !newAddr.line1.trim() ||
+      !newAddr.city.trim() ||
+      !isValidPinCode(newAddr.pincode) ||
+      !isValidPhone(newAddr.phone)
+    ) {
+      showToast(
+        'Please enter a valid address, phone, and 6-digit PIN code.',
+        'error'
+      )
       return
     }
-    addAddress(newAddr)
-    setAddrFormOpen(false)
-    setNewAddr({
-      label: 'Home',
-      fullName: user?.fullName || '',
-      phone: '',
-      line1: '',
-      city: '',
-      state: 'Karnataka',
-      pincode: '',
-    })
-    showToast('Address saved.', 'success')
+
+    try {
+      await addAddress(newAddr)
+
+      setAddrFormOpen(false)
+      setNewAddr({
+        label: 'Home',
+        fullName: user?.fullName || '',
+        phone: '',
+        line1: '',
+        city: '',
+        state: 'Karnataka',
+        pincode: '',
+      })
+
+      showToast('Address saved.', 'success')
+    } catch (error) {
+      console.error('Address save failed:', error)
+      showToast('Unable to save address. Please try again.', 'error')
+    }
   }
 
-  const handleLogout = () => {
-    logout()
-    showToast('You have been signed out.', 'info')
-    navigate('/')
+
+  const handleRemoveAddress = async (addressId) => {
+    try {
+      await removeAddress(addressId)
+      showToast('Address deleted.', 'success')
+    } catch (error) {
+      console.error('Address deletion failed:', error)
+      showToast('Unable to delete address. Please try again.', 'error')
+    }
   }
+
+
+
+  
+  const handleLogout = async () => {
+    try {
+      await logout()
+      showToast('You have been signed out.', 'info')
+      navigate('/')
+    } catch (error) {
+      console.error('Logout failed:', error)
+      showToast('Unable to sign out. Please try again.', 'error')
+    }
+  }
+
 
   // Allow wishlist access even before sign-in, while prompting sign-in for profile/addresses
   if (!user && activeTab !== 'wishlist') {
@@ -367,7 +414,7 @@ export default function AccountPage() {
                           </span>
                           <button
                             type="button"
-                            onClick={() => removeAddress(addr.id)}
+                            onClick={() => handleRemoveAddress(addr.id)}
                             aria-label="Delete address"
                             className="p-1 text-brand-subtle hover:text-brand-danger"
                           >
