@@ -1,0 +1,32 @@
+node_modules
+# Keep environment variables out of version control
+.env
+
+/generated/prisma
+
+# Dependencies
+node_modules/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+
+# Backups
+backup-*/
+*.bak
+*.zip
+schema-backup-*.txt
+
+# Logs
+logs/
+*.log
+
+# Testing and temporary files
+test-images/
+*.tmp
+
+# Editor settings
+.vscode/
+.DS_Store
+

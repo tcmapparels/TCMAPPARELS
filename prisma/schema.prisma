@@ -1,0 +1,438 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// User roles
+
+enum Role {
+  CUSTOMER
+  ADMIN
+}
+
+// OTP purpose
+
+enum OtpPurpose {
+  EMAIL_VERIFICATION
+  PASSWORD_RESET
+}
+
+// Customer and Admin accounts
+
+model User {
+  id            Int      @id @default(autoincrement())
+  name          String
+  email         String   @unique
+  password      String
+  role          Role     @default(CUSTOMER)
+  emailVerified Boolean  @default(false)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  sessions      Session[]
+  otps          Otp[]
+  cartItems     CartItem[]
+  wishlistItems WishlistItem[]
+  addresses     Address[]
+  orders        Order[]
+}
+
+// Login session management
+
+model Session {
+  id               String    @id @default(uuid())
+  userId           Int
+  refreshTokenHash String    @unique
+  expiresAt        DateTime
+  revokedAt        DateTime?
+  createdAt        DateTime  @default(now())
+  updatedAt        DateTime  @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([expiresAt])
+}
+
+// Email verification and password reset
+
+model Otp {
+  id        String     @id @default(uuid())
+  userId    Int
+  otpHash   String
+  purpose   OtpPurpose
+  expiresAt DateTime
+  attempts  Int        @default(0)
+  usedAt    DateTime?
+  createdAt DateTime   @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, purpose])
+  @@index([expiresAt])
+}
+
+// Product publishing status
+
+enum ProductStatus {
+  DRAFT
+  PUBLISHED
+  ARCHIVED
+}
+
+// Product categories
+
+model Category {
+  id          Int      @id @default(autoincrement())
+  name        String   @unique
+  slug        String   @unique
+  description String?
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  products Product[]
+}
+
+// Product information
+
+model Product {
+  id          Int    @id @default(autoincrement())
+  name        String
+  slug        String @unique
+  description String
+  brand       String @default("TCM APPARELS")
+
+  price     Decimal  @db.Decimal(12, 2)
+  salePrice Decimal? @db.Decimal(12, 2)
+
+  categoryId Int
+  category   Category @relation(fields: [categoryId], references: [id])
+
+  status     ProductStatus @default(DRAFT)
+  isFeatured Boolean       @default(false)
+
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+  deletedAt DateTime?
+
+  images        ProductImage[]
+  variants      ProductVariant[]
+  wishlistItems WishlistItem[]
+
+  @@index([categoryId])
+  @@index([status, deletedAt])
+  @@index([price])
+  @@index([createdAt])
+}
+
+// Product sizes, colours and stock
+
+model ProductVariant {
+  id        Int     @id @default(autoincrement())
+  productId Int
+  sku       String  @unique
+  size      String
+  color     String
+  stock     Int     @default(0)
+  isActive  Boolean @default(true)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  product Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  cartItems  CartItem[]
+  orderItems OrderItem[]
+
+  @@unique([productId, size, color])
+  @@index([stock])
+}
+
+// Multiple product images
+
+model ProductImage {
+  id        Int      @id @default(autoincrement())
+  productId Int
+  imageUrl  String
+  publicId  String?
+  altText   String?
+  position  Int      @default(0)
+  createdAt DateTime @default(now())
+
+  product Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@index([productId, position])
+}
+
+// Shopping cart management
+
+model CartItem {
+  id        Int @id @default(autoincrement())
+  userId    Int
+  variantId Int
+  quantity  Int @default(1)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  variant ProductVariant @relation(fields: [variantId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, variantId])
+  @@index([variantId])
+}
+
+// Customer wishlist management
+
+model WishlistItem {
+  id        Int      @id @default(autoincrement())
+  userId    Int
+  productId Int
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  product Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, productId])
+  @@index([productId])
+  @@index([userId, createdAt])
+}
+
+// Delivery address types
+
+enum AddressType {
+  HOME
+  WORK
+  OTHER
+}
+
+// Customer delivery addresses
+
+model Address {
+  id     Int @id @default(autoincrement())
+  userId Int
+
+  fullName       String
+  phone          String
+  alternatePhone String?
+
+  addressLine1 String
+  addressLine2 String?
+  landmark     String?
+
+  city       String
+  district   String?
+  state      String
+  postalCode String
+  country    String  @default("India")
+
+  type      AddressType @default(HOME)
+  isDefault Boolean     @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, isDefault])
+  @@index([userId, createdAt])
+}
+
+// ========================================
+// ORDER MANAGEMENT
+// ========================================
+
+// Order status
+
+enum OrderStatus {
+  PENDING
+  CONFIRMED
+  PROCESSING
+  SHIPPED
+  OUT_FOR_DELIVERY
+  DELIVERED
+  CANCELLED
+  RETURNED
+}
+
+// Payment methods
+
+enum PaymentMethod {
+  COD
+  ONLINE
+}
+
+// Payment status
+
+enum PaymentStatus {
+  PENDING
+  PAID
+  FAILED
+  REFUNDED
+  CANCELLED
+}
+
+// Main order information
+
+model Order {
+  id             Int    @id @default(autoincrement())
+  orderNumber    String @unique
+  idempotencyKey String
+  userId         Int
+
+  status OrderStatus @default(PENDING)
+
+  paymentMethod PaymentMethod @default(COD)
+  paymentStatus PaymentStatus @default(PENDING)
+
+  subtotal    Decimal @db.Decimal(14, 2)
+  discount    Decimal @default(0) @db.Decimal(14, 2)
+  shippingFee Decimal @default(0) @db.Decimal(14, 2)
+  taxAmount   Decimal @default(0) @db.Decimal(14, 2)
+  totalAmount Decimal @db.Decimal(14, 2)
+
+  currency      String @default("INR")
+  totalQuantity Int
+
+  customerNotes      String?
+  cancellationReason String?
+  trackingNumber     String?
+  courierName        String?
+
+  stockRestored Boolean @default(false)
+
+  confirmedAt DateTime?
+  shippedAt   DateTime?
+  deliveredAt DateTime?
+  cancelledAt DateTime?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Restrict)
+
+  items         OrderItem[]
+  address       OrderAddress?
+  statusHistory OrderStatusHistory[]
+  payments      Payment[]
+
+  @@unique([userId, idempotencyKey])
+  @@index([userId, createdAt])
+  @@index([status, createdAt])
+  @@index([paymentStatus])
+  @@index([createdAt])
+}
+
+// Purchased product details
+
+model OrderItem {
+  id        Int  @id @default(autoincrement())
+  orderId   Int
+  variantId Int?
+
+  productName String
+  productSlug String
+  sku         String
+  size        String
+  color       String
+  imageUrl    String?
+
+  quantity Int
+
+  originalPrice Decimal @db.Decimal(12, 2)
+  sellingPrice  Decimal @db.Decimal(12, 2)
+  discount      Decimal @db.Decimal(14, 2)
+  lineTotal     Decimal @db.Decimal(14, 2)
+
+  createdAt DateTime @default(now())
+
+  order Order @relation(fields: [orderId], references: [id], onDelete: Restrict)
+
+  variant ProductVariant? @relation(fields: [variantId], references: [id], onDelete: SetNull)
+
+  @@index([orderId])
+  @@index([variantId])
+}
+
+// Permanent delivery address snapshot
+
+model OrderAddress {
+  id      Int @id @default(autoincrement())
+  orderId Int @unique
+
+  fullName       String
+  phone          String
+  alternatePhone String?
+
+  addressLine1 String
+  addressLine2 String?
+  landmark     String?
+
+  city       String
+  district   String?
+  state      String
+  postalCode String
+  country    String  @default("India")
+
+  type AddressType @default(HOME)
+
+  createdAt DateTime @default(now())
+
+  order Order @relation(fields: [orderId], references: [id], onDelete: Restrict)
+}
+
+// Order tracking history
+
+model OrderStatusHistory {
+  id      Int @id @default(autoincrement())
+  orderId Int
+
+  status OrderStatus
+  notes  String?
+
+  changedBy Int?
+
+  createdAt DateTime @default(now())
+
+  order Order @relation(fields: [orderId], references: [id], onDelete: Restrict)
+
+  @@index([orderId, createdAt])
+}
+
+// Payment transaction information
+
+model Payment {
+  id      Int @id @default(autoincrement())
+  orderId Int
+
+  method PaymentMethod
+  status PaymentStatus @default(PENDING)
+
+  amount   Decimal @db.Decimal(14, 2)
+  currency String  @default("INR")
+
+  gateway          String?
+  gatewayOrderId   String? @unique
+  gatewayPaymentId String? @unique
+
+  transactionId String? @unique
+  failureReason String?
+
+  paidAt     DateTime?
+  refundedAt DateTime?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  order Order @relation(fields: [orderId], references: [id], onDelete: Restrict)
+
+  @@index([orderId])
+  @@index([status, createdAt])
+}
